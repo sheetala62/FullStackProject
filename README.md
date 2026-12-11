@@ -86,7 +86,6 @@ node createAdmin.js
 ```
 
 The script reads `ADMIN_EMAIL` and `ADMIN_PASSWORD` from `.env`. It is safe to run more than once — it does nothing if the admin already exists.
-
 ### Frontend Setup
 
 1. Navigate to frontend:
@@ -252,7 +251,7 @@ This project includes comprehensive testing artifacts in the `testing/` folder t
 ```bash
 cd backend
 npm install
-npm start
+node server.js
 ```
 
 **Import and run the Postman collection** to verify all endpoints.
